@@ -1,0 +1,62 @@
+# Definiert den Block als MultiCrafter
+type: MultiCrafter
+
+name: miranit-processor
+localizedName: Miranit-Prozessor
+description: Verarbeitet rohes Miranit wahlweise zu Miranit-Platten oder Miranit-Kugeln.
+size: 2
+health: 260
+itemCapacity: 15
+hasPower: true
+hasItems: true
+
+jsonRecipes: [
+  {
+    name: miranit-to-plate
+    input: {
+      items: [
+        "miranit/2"
+      ]
+      power: 1.5
+    }
+    output: {
+      items: [
+        "miranit-plate/1"
+      ]
+    }
+    craftTime: 60
+    alwaysUnlocked: true
+  }
+  {
+    name: miranit-to-sphere
+    input: {
+      items: [
+        "miranit/1"
+        "ferrox-ore/1"
+      ]
+      power: 2.0
+    }
+    output: {
+      items: [
+        "miranit-sphere/2"
+      ]
+    }
+    craftTime: 45
+    alwaysUnlocked: true
+  }
+]
+
+requirements: [
+  "ferrox-ore/60"
+  "miranit/30"
+]
+category: "crafting"
+
+research: {
+  parent: ferrox-drill
+  requirements: [
+    "ferrox-ore/180"
+    "miranit/90"
+  ]
+}
+

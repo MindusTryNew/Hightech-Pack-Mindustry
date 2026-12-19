@@ -1,0 +1,30 @@
+name: Quantenphysik
+localizedName: Quantenphysik
+description: Der erste Sektor auf xTec. Sammle Ferrox aus den Erzadern und halte die Angriffe der Wellen aus.
+
+# Gehört zum Planeten xTec. Nummer = Position im Sektor-Gitter des Planeten (sectorSize in xtec.hjson).
+planet: xtec
+sector: 0
+
+# Ablauf und Schwierigkeit
+captureWave: 8
+difficulty: 4
+startWaveTimeMultiplier: 2
+addStartingItems: true
+
+# Von Anfang an betretbar
+alwaysUnlocked: true
+requireUnlock: false
+showHidden: false
+showSectorLandInfo: true
+
+# Regeln (ersetzen die Standardregel, deshalb winWave hier erneut setzen).
+# In den Regeln brauchen Items den vollen Namen mit Mod-Präfix.
+rules: {
+    winWave: 8
+    loadout: [
+        {item: hightech-pack-ferrox-ore, amount: 5}
+    ]
+}
+
+research: quantum-core
