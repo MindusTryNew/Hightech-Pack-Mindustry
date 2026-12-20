@@ -1,8 +1,0 @@
-name: ferrox-ore
-localizedName: Ferrox
-description: Grauer, rauer Erz von xTec. Grundlage aller Hightech-Materialien.
-color: "#8a8f98"
-hardness: 1
-cost: 0.8
-research: quantum-core
-

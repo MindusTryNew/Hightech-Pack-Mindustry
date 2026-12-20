@@ -1,7 +1,0 @@
-name: miranit-sphere
-localizedName: Miranit-Kugel
-description: Verdichtete Miranit-Kugel mit hoher Energiedichte für xTec-Systeme.
-color: "#b388ff"
-charge: 0.35
-cost: 2.2
-research: miranit

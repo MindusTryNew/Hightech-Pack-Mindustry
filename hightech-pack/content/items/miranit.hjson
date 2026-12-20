@@ -1,8 +1,0 @@
-type: Item
-name: miranit
-localizedName: Miranit
-description: Violettes Kristallerz von xTec. Seltener und härter als Ferrox.
-color: "#b05cff"
-hardness: 1
-cost: 1.4
-research: ferrox-ore

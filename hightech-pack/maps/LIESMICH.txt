@@ -1,5 +1,0 @@
-Hier kommt die Karte des Sektors "Quantenphysik" hinein.
-
-Dateiname der Karte:   hightech-pack-quantenphysik.msav
-
-Die Karte erstellst du im Spiel (Karteneditor), siehe README.md im Hauptordner.

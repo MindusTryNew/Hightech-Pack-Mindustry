@@ -1,9 +1,0 @@
-type: OreBlock
-name: Ferrox-Ader
-localizedName: Ferrox-Ader
-description: Erzader mit Ferrox. Mit einem Bohrer abbaubar.
-itemDrop: ferrox-ore
-variants: 3
-oreDefault: true
-oreThreshold: 0.82
-oreScale: 24
