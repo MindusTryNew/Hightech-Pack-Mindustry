@@ -1,0 +1,57 @@
+type: Planet
+name: xTec
+localizedName: xTec
+description: Ein rauer, grauer Planet mit leuchtenden Kristalladern und Plasmaseen.
+radius: 1.2
+# Sektor-Gitter: erst damit hat der Planet mehrere Sektoren (Erekir nutzt 2)
+sectorSize: 2
+rotateTime: 900
+sectorSeed: 42
+startSector: 0
+alwaysUnlocked: true
+autoAssignPlanet: true
+iconColor: "#00e5ff"
+
+# Landen nur auf Sektoren mit eigenem Preset (kein zufälliger Nummern-Sektor)
+allowLaunchToNumbered: false
+# Für das Sektor-Gitter nötig (HJSON liefert dafür den Standard-Generator)
+generator: {}
+
+# Atmosphäre: Neonblau, mit lila Wolken
+atmosphereColor: "#00e5ff"
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+landCloudColor: "#b388ff"
+
+# Oberfläche: graues Gestein mit hellblauen Kristallfeldern (zwei Farben, zweites Rauschen verteilt sie)
+mesh: {
+    type: NoiseMesh
+    seed: 7
+    divisions: 6
+    radius: 1.2
+    octaves: 5
+    persistence: 0.55
+    scale: 2.2
+    mag: 0.45
+    color1: "#4f5561"
+    color2: "#8a8f98"
+    coct: 3
+    cper: 0.5
+    cscl: 3.5
+    cthresh: 0.5
+}
+
+# Wolkenschicht: zarte lila Schleier
+cloudMesh: {
+    type: HexSkyMesh
+    seed: 3
+    speed: 0.15
+    radius: 0.14
+    divisions: 5
+    color: "#b388ffa6"
+    octaves: 2
+    persistence: 0.45
+    scale: 1.2
+    thresh: 0.46
+}
+defaultCore: quantum-core
