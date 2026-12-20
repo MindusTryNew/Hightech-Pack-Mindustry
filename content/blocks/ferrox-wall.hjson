@@ -1,0 +1,12 @@
+type: Wall
+name: Kleine Ferrox-Mauer
+localizedName: Kleine Ferrox-Mauer
+description: Eine kleine Mauer aus Ferrox. Schützt Geschütze und Maschinen.
+category: "defense"
+size: 1
+health: 170
+requirements: ["ferrox-ore/5"]
+research: {
+    parent: quantum-core
+    requirements: ["ferrox-ore/60"]
+}

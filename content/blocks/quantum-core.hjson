@@ -1,0 +1,17 @@
+type: CoreBlock
+name: Quantenkern
+localizedName: Quantenkern
+description: Der Ursprung von xTec. Lagert Ferrox und setzt die Xtec-Drohne ein.
+alwaysUnlocked: true
+category: "effect"
+size: 4
+health: 800
+itemCapacity: 800
+unitType: xtec-drone
+isFirstTier: true
+requirements: ["ferrox-ore/200"]
+research: {
+    root: true
+    planet: xtec
+}
+ 

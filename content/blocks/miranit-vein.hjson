@@ -1,0 +1,9 @@
+type: OreBlock
+name: Miranit-Ader
+localizedName: Miranit-Ader
+description: Erzader mit Miranit. Mit einem Bohrer abbaubar.
+itemDrop: miranit
+variants: 3
+oreDefault: true
+oreThreshold: 0.86
+oreScale: 20

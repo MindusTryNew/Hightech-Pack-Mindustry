@@ -1,0 +1,40 @@
+type: ItemTurret
+name: ferrox-turret
+localizedName: Ferrox-Geschütz
+description: Das erste Geschütz von xTec. Verschießt Ferrox auf Boden- und Luftziele.
+category: "turret"
+size: 2
+health: 120
+range: 157.5
+reload: 30
+rotateSpeed: 7
+inaccuracy: 3
+recoil: 2
+shootCone: 15
+targetAir: true
+targetGround: true
+maxAmmo: 10
+ammoPerShot: 1
+requirements: ["ferrox-ore/60"]
+ammoTypes: {
+    ferrox-ore: {
+        type: BasicBulletType
+        damage: 16
+        speed: 3.5
+        lifetime: 45
+        width: 6
+        height: 10
+        ammoMultiplier: 2
+        backColor: "#00e5ff"
+        frontColor: "#ffffff"
+        trailColor: "#00e5ff"
+        trailLength: 6
+        trailWidth: 1
+    }
+}
+
+
+research: {
+    parent: quantum-core
+    requirements: ["ferrox-ore/80"]
+}
