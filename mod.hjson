@@ -1,0 +1,7 @@
+name: hightech-pack
+displayName: Hightech-Paket
+author: Q
+version: 3.5
+minGameVersion: 146
+description: "Eigener Planet xTec mit Ferrox-Erzadern und dem Sektor Quantenphysik. Neuaufbau in Arbeit."
+dependencies: ["multicrafter"]
